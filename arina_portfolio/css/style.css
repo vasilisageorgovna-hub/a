@@ -1,0 +1,90 @@
+
+body {
+  background-color: #000 !important;
+  color: #fff !important;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+.navbar {
+  background-color: #000 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.navbar a {
+  color: #fff !important;
+}
+.navbar a:hover {
+  color: #bbb !important;
+}
+
+
+.hero {
+  background-color: #000;
+  color: #fff;
+}
+.hero-title {
+  color: #fff;
+}
+.hero-subtitle {
+  color: #ccc;
+}
+
+
+section {
+  background-color: #000 !important;
+  color: #fff !important;
+}
+
+
+.card {
+  background-color: #111 !important;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+.card:hover {
+  background-color: #181818 !important;
+  transform: translateY(-4px);
+  transition: all 0.3s ease;
+}
+
+
+footer {
+  background-color: #000 !important;
+  color: #fff !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+.btn {
+  background-color: #fff !important;
+  color: #000 !important;
+  border: none;
+}
+.btn:hover {
+  background-color: #ccc !important;
+}
+
+
+.form-control-dark,
+input,
+textarea {
+  background-color: #111 !important;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff !important;
+}
+
+
+a {
+  color: #aaa;
+}
+a:hover {
+  color: #fff;
+}
+
+
+
+
+section {
+  border-top: none !important;
+}
+
